@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Слайдер изображений</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Галерея путешествий</h1>
+       
+        <div class="slider">
+            <div class="slider-wrapper">
+                <div class="slide">
+                    <div class="slide-image">
+                        <img src="Уральский хребет.JPG"
+                             alt="Уральский хребет"
+                             loading="lazy">
+                    </div>
+                    <div class="slide-content">
+                        <h3 class="slide-title">Уральский хребет</h3>
+                        <p class="slide-description">
+                            Главный Уральский хребет — горный хребет Северного Урала, расположенный вдоль границы Свердловской области и Пермского края.
+                        </p>
+                        <div class="slide-meta">
+                            <span class="location">
+                                <i class="fas fa-map-marker-alt"></i> Россия, Урал
+                            <span class="date">
+                                <i class="far fa-calendar"></i> Апрель 2024
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <div class="slide-image">
+                        <img src="Скалы Три брата.jpg"
+                             alt="Скалы Три брата"
+                             loading="lazy">
+                    </div>
+                    <div class="slide-content">
+                        <h3 class="slide-title">Скалы Три брата</h3>
+                        <p class="slide-description">
+                        Один из символов Камчатки. Столбы-кекуры базальтового происхождения находятся на расстоянии 300 метров от берега. О Трёх братьях есть красивая легенда. В ней говорится, что много веков назад у камчатских берегов резвилось морское божество: насылало сильные волны и ветра на поселения людей. Тогда три брата-богатыря решили закрыть собой вход в бухту. Морской дух разозлился, но вредить жителям полуострова больше не мог. Чтобы отомстить, он превратил братьев в скалы. Окаменев, они продолжили защищать родную землю от стихии.
+                        </p>
+                        <div class="slide-meta">
+                            <span class="location">
+                                <i class="fas fa-map-marker-alt"></i> Россия, Камчатка
+                            </span>
+                            <span class="date">
+                                <i class="far fa-calendar"></i> Август 2024
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <div class="slide-image">
+                        <img src="Ленские стобы.jpg"
+                             alt="Ленские столбы"
+                             loading="lazy">
+                    </div>
+                    <div class="slide-content">
+                        <h3 class="slide-title">Ленские столбы</h3>
+                        <p class="slide-description">
+                            Национальный парк в Якутии, расположенный на берегу реки Лены. Находится в Хангаласском улусе Якутии, в 104 км от города Покровска
+                        </p>
+                        <div class="slide-meta">
+                            <span class="location">
+                                <i class="fas fa-map-marker-alt"></i> Россия, Якутия
+                            </span>
+                            <span class="date">
+                                <i class="far fa-calendar"></i> Июнь 2024
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <div class="slide-image">
+                        <img src="Плато Путорана.jpg"
+                             alt="Плато Путорана"
+                             loading="lazy">
+                    </div>
+                    <div class="slide-content">
+                        <h3 class="slide-title">Плато Путорана</h3>
+                        <p class="slide-description">
+                            На севере и западе плато обрывается крутым уступом (800 и более метров), в то время как южная и восточная части характеризуются пологими склонами. Максимальная высота — 1701 метр, среди высочайших вершин — горы Камень (1701 метр), Холокит (1542 метра), Котуйская (1510 метров). На севере граничит с Таймыром. Площадь плато—250 тыс.км²
+                        </p>
+                        <div class="slide-meta">
+                            <span class="location">
+                                <i class="fas fa-map-marker-alt"></i> Россия,Красноярский край
+                            </span>
+                            <span class="date">
+                                <i class="far fa-calendar"></i> Март 2024
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="slider-btn prev-btn" aria-label="Предыдущий слайд">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slider-btn next-btn" aria-label="Следующий слайд">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+            <div class="slider-indicators">
+                <button class="indicator active" data-index="0" aria-label="Перейти к слайду 1"></button>
+                <button class="indicator" data-index="1" aria-label="Перейти к слайду 2"></button>
+                <button class="indicator" data-index="2" aria-label="Перейти к слайду 3"></button>
+                <button class="indicator" data-index="3" aria-label="Перейти к слайду 4"></button>
+            </div>
+
+            <div class="slide-counter">
+                <span class="current-slide">1</span>
+                <span class="counter-separator">/</span>
+                <span class="total-slides">4</span>
+            </div>
+        </div>
+
+        <div class="slider-info">
+            <p>Используйте стрелки для навигации или кликните на точки внизу слайдера</p>
+            <div class="auto-play-control">
+                <label class="switch">
+                    <input type="checkbox" id="auto-play" checked>
+                    <span class="slider-switch"></span>
+                </label>
+                <span class="auto-play-label">Автопрокрутка</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
